@@ -1,33 +1,27 @@
 # Minghao Liu
 
-I lead an AI research team at **Accenture**. I study how agents judge their own progress, how language models choose between answers and how world models predict what happens next.
+I lead an AI research team at **Accenture**. I work on world models, language model reasoning and self-improving agents. I earned my PhD at UC Santa Cruz and worked on 3D faces and avatars at Meta Reality Labs and ByteDance.
 
-[Website](https://mikelmh025.github.io/Minghao-web-page/) · [Projects](https://mikelmh025.github.io/Minghao-web-page/projects/) · [Publications](https://mikelmh025.github.io/Minghao-web-page/pub/) · [Google Scholar](https://scholar.google.com/citations?user=Th8DIfYAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/minghao-liu-mliu40/)
+[Website](https://mikelmh025.github.io/Minghao-web-page/) · [Publications](https://mikelmh025.github.io/Minghao-web-page/pub/) · [Google Scholar](https://scholar.google.com/citations?user=Th8DIfYAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/minghao-liu-mliu40/)
 
-## Try an experiment
+## Selected work
 
-[![GenIR shows four rounds of an image search for giraffes.](https://mikelmh025.github.io/Minghao-web-page/assets/research/genir.png)](https://mikelmh025.github.io/Minghao-web-page/labs/genir-explorer/)
+**[Code world model](https://mikelmh025.github.io/Minghao-web-page/research/#worlds)** · [P23 replay](https://mikelmh025.github.io/Minghao-web-page/projects/#world) · [Video](https://mikelmh025.github.io/Minghao-web-page/assets/research/p23.mp4)<br>
+I moved a barrier while keeping the ball’s initial motion fixed. Compare two seconds of predicted motion with the simulator, frame by frame.
 
-**[GenIR Explorer](https://mikelmh025.github.io/Minghao-web-page/labs/genir-explorer/) · NeurIPS 2025**<br>
-An image search engine draws what it thinks you mean. Replay ten refinements to see how the closest match changes in a small gallery. [Demo source](https://github.com/mikelmh025/genir-explorer) · [GenIR code](https://github.com/mikelmh025/generative_ir) · [Paper](https://arxiv.org/abs/2506.06220)
+<a href="https://mikelmh025.github.io/Minghao-web-page/projects/#world"><img width="350" src="https://mikelmh025.github.io/Minghao-web-page/assets/research/p23-poster.png" alt="P23 forecasts and simulator paths for the original and shifted barrier"></a>
 
-**[Reasoning Trace Explorer](https://mikelmh025.github.io/Minghao-web-page/labs/reasoning-trace-explorer/) · ICML 2026**<br>
-When should confidence outweigh a majority vote? Try three synthetic examples, including a case where confidence points to the wrong answer. [Demo source](https://github.com/mikelmh025/reasoning-trace-explorer) · [CDG code](https://github.com/Accenture/CDG) · [Paper](https://arxiv.org/abs/2605.25244)
+**[Confidence Dynamic Gain](https://github.com/Accenture/CDG)** · ICML 2026 · [Paper](https://arxiv.org/abs/2605.25244) · [Demo](https://mikelmh025.github.io/Minghao-web-page/labs/reasoning-trace-explorer/) · [Demo code](https://github.com/mikelmh025/reasoning-trace-explorer)<br>
+We use changes in confidence to choose between answers. Three synthetic examples show when this helps and when it fails.
 
-**[World Model Playground](https://mikelmh025.github.io/Minghao-web-page/labs/world-model-playground/) · Interactive physics**<br>
-Move a barrier and find the first frame where a forecast diverges from the simulated path. Try a glancing strike, a gravity arc or a bank shot. [Demo source](https://github.com/mikelmh025/world-model-playground) · [World models guide](https://mikelmh025.github.io/Minghao-web-page/decks/world-models.html#p23)
+**[GenIR](https://github.com/mikelmh025/generative_ir)** · NeurIPS 2025 · [Paper](https://arxiv.org/abs/2506.06220) · [Demo](https://mikelmh025.github.io/Minghao-web-page/labs/genir-explorer/#suitcase) · [Demo code](https://github.com/mikelmh025/genir-explorer)<br>
+Our search system draws its interpretation of a query so people can correct it. Replay the feedback with a 13-photo gallery.
 
-## Tools and visual experiments
+**[Tag-based avatars](https://github.com/mikelmh025/Tag-based-avatar)** · NeSy 2025 · [Paper](https://proceedings.mlr.press/v284/liu25a.html)<br>
+We used descriptions of facial features to build editable 3D avatars from portraits.
 
-| Project | Try it |
-| --- | --- |
-| [Vision experiments](https://github.com/mikelmh025/vision_framework) | [Change the class balance](https://mikelmh025.github.io/Minghao-web-page/projects/#balance) before training a ResNet. |
-| [ChainGAN](https://github.com/mikelmh025/ICPR22_ChianGAN) | [Compare eight low-light scenes](https://mikelmh025.github.io/Minghao-web-page/labs/chaingan/) with the reference photos. |
-| [Laplacian blending](https://github.com/mikelmh025/LPB) | [Move the seam](https://mikelmh025.github.io/Minghao-web-page/labs/blending/) between two images. |
-| [Tag-based avatars](https://github.com/mikelmh025/Tag-based-avatar) | [Compare predicted hairstyles](https://proceedings.mlr.press/v284/liu25a.html) with the original portraits. |
-| [Image annotation](https://github.com/mikelmh025/Mturk_annotation_page) | [Label images](https://mikelmh025.github.io/Minghao-web-page/labs/annotation/annotation.html) and save your answers as JSON. |
-| [Meowdoku](https://github.com/mikelmh025/meowdoku-solver) | [Paste a screenshot](https://mikelmh025.github.io/meowdoku-solver/) and replay the deductions. |
+## Teaching and side projects
 
-[Recursive self-improvement](https://mikelmh025.github.io/Minghao-web-page/decks/rsi.html) · [LLM infrastructure](https://mikelmh025.github.io/Minghao-web-page/decks/llm-infra.html) · [LLM foundations](https://mikelmh025.github.io/Minghao-web-page/decks/llm-foundations.html) · [Browser arcade](https://mikelmh025.github.io/Minghao-web-page/arcade/arcade.html)
+[World Model Playground](https://github.com/mikelmh025/world-model-playground) uses hand-coded physics to illustrate prediction errors. [Try the simulator](https://mikelmh025.github.io/Minghao-web-page/labs/world-model-playground/).
 
-I earned my PhD at UC Santa Cruz. Before Accenture, I worked on 3D faces and avatars at Meta Reality Labs and ByteDance.
+[Interactive slides](https://mikelmh025.github.io/Minghao-web-page/slides/) · [Vision tools](https://mikelmh025.github.io/Minghao-web-page/projects/#blend) · [Meowdoku](https://github.com/mikelmh025/meowdoku-solver) · [Browser arcade](https://mikelmh025.github.io/Minghao-web-page/arcade/arcade.html)
