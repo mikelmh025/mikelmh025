@@ -4,24 +4,35 @@ I lead an AI research team at **Accenture**. I work on world models, language mo
 
 [Website](https://mikelmh025.github.io/Minghao-web-page/) · [Publications](https://mikelmh025.github.io/Minghao-web-page/pub/) · [Google Scholar](https://scholar.google.com/citations?user=Th8DIfYAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/minghao-liu-mliu40/)
 
-## Selected work
+## Work in progress
 
 **[Code world model](https://mikelmh025.github.io/Minghao-web-page/research/#worlds)** · [P23 replay](https://mikelmh025.github.io/Minghao-web-page/projects/#world) · [Video](https://mikelmh025.github.io/Minghao-web-page/assets/research/p23.mp4)<br>
 I moved a barrier while keeping the ball’s initial motion fixed. Compare two seconds of predicted motion with the simulator, frame by frame.
 
 <a href="https://mikelmh025.github.io/Minghao-web-page/projects/#world"><img width="350" src="https://mikelmh025.github.io/Minghao-web-page/assets/research/p23-poster.png" alt="P23 forecasts and simulator paths for the original and shifted barrier"></a>
 
-**[Confidence Dynamic Gain](https://github.com/Accenture/CDG)** · ICML 2026 · [Paper](https://arxiv.org/abs/2605.25244) · [Demo](https://mikelmh025.github.io/Minghao-web-page/labs/reasoning-trace-explorer/) · [Demo code](https://github.com/mikelmh025/reasoning-trace-explorer)<br>
-We use changes in confidence to choose between answers. Three synthetic examples show when this helps and when it fails.
+## Selected papers
 
-**[GenIR](https://github.com/mikelmh025/generative_ir)** · NeurIPS 2025 · [Paper](https://arxiv.org/abs/2506.06220) · [Demo](https://mikelmh025.github.io/Minghao-web-page/labs/genir-explorer/#suitcase) · [Demo code](https://github.com/mikelmh025/genir-explorer)<br>
-Our search system draws its interpretation of a query so people can correct it. Replay the feedback with a 13-photo gallery.
+**Confidence Dynamic Gain** · ICML 2026 · [Paper](https://arxiv.org/abs/2605.25244) · [Code](https://github.com/Accenture/CDG)<br>
+We use changes in confidence along reasoning traces to choose between candidate answers.
 
-**[Tag-based avatars](https://github.com/mikelmh025/Tag-based-avatar)** · NeSy 2025 · [Paper](https://proceedings.mlr.press/v284/liu25a.html)<br>
+**GenIR** · NeurIPS 2025 · [Paper](https://arxiv.org/abs/2506.06220) · [Project](https://visual-generative-ir.github.io/) · [Code](https://github.com/mikelmh025/generative_ir)<br>
+Generated images show users how a search system interprets their query so they can refine it.
+
+**Tag-based avatars** · NeSy 2025 · [Paper](https://proceedings.mlr.press/v284/liu25a.html)<br>
 We used descriptions of facial features to build editable 3D avatars from portraits.
 
-## Teaching and side projects
+**ChainGAN** · ICPR 2022 · [Paper](https://ieeexplore.ieee.org/document/9956704)<br>
+We studied low-light image enhancement with chain-consistent adversarial networks.
 
-[World Model Playground](https://github.com/mikelmh025/world-model-playground) uses hand-coded physics to illustrate prediction errors. [Try the simulator](https://mikelmh025.github.io/Minghao-web-page/labs/world-model-playground/).
+## Earlier code
 
-[Interactive slides](https://mikelmh025.github.io/Minghao-web-page/slides/) · [Vision tools](https://mikelmh025.github.io/Minghao-web-page/projects/#blend) · [Meowdoku](https://github.com/mikelmh025/meowdoku-solver) · [Browser arcade](https://mikelmh025.github.io/Minghao-web-page/arcade/arcade.html)
+- **2025** · [Image annotation](https://github.com/mikelmh025/Mturk_annotation_page) — Single and multiple selection templates for Mechanical Turk.
+- **2023** · [Vision experiments](https://github.com/mikelmh025/vision_framework) — PyTorch training loops and samplers for image classification.
+- **2021** · [Laplacian pyramid blending](https://github.com/mikelmh025/LPB) — Multiscale image blending in Python, with [original comparisons](https://github.com/mikelmh025/LPB/tree/main/vsBaseline).
+
+## Interactive demos, slides and games
+
+The [browser demos](https://mikelmh025.github.io/Minghao-web-page/projects/#demos) were built separately for my website. They include a voting simulator with synthetic inputs, a replay of public image searches and a hand-coded physics playground.
+
+[Interactive slides](https://mikelmh025.github.io/Minghao-web-page/projects/#slides) · [Meowdoku](https://github.com/mikelmh025/meowdoku-solver) · [Browser arcade](https://mikelmh025.github.io/Minghao-web-page/arcade/arcade.html)
