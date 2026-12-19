@@ -24,3 +24,4 @@ We studied how people describe facial features and used those descriptions to bu
 - [LLM Infrastructure](https://mikelmh025.github.io/Minghao-web-page/decks/llm-infra.html) — plan a GPU mesh or step through a batch of inference requests.
 - [LLM Foundations](https://mikelmh025.github.io/Minghao-web-page/decks/llm-foundations.html) — explore 45 papers with interactive examples.
 - [The Arcade](https://mikelmh025.github.io/Minghao-web-page/arcade/arcade.html) — 31 browser games. Try Echo Hunter if you want to navigate by sound.
+- [Meowdoku Solver](https://github.com/mikelmh025/meowdoku-solver) — paste a screenshot and step through the solution offline.
