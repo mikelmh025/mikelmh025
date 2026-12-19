@@ -9,13 +9,13 @@ I lead an AI research team at **Accenture**. I study how agents judge their own 
 [![GenIR shows four rounds of an image search for giraffes.](https://mikelmh025.github.io/Minghao-web-page/assets/research/genir.png)](https://mikelmh025.github.io/Minghao-web-page/labs/genir-explorer/)
 
 **[GenIR Explorer](https://mikelmh025.github.io/Minghao-web-page/labs/genir-explorer/) · NeurIPS 2025**<br>
-An image search engine draws what it thinks you mean. Replay ten refinements to see how the closest match changes in a small gallery. [Code](https://github.com/mikelmh025/generative_ir) · [Paper](https://arxiv.org/abs/2506.06220)
+An image search engine draws what it thinks you mean. Replay ten refinements to see how the closest match changes in a small gallery. [Demo source](https://github.com/mikelmh025/genir-explorer) · [GenIR code](https://github.com/mikelmh025/generative_ir) · [Paper](https://arxiv.org/abs/2506.06220)
 
 **[Reasoning Trace Explorer](https://mikelmh025.github.io/Minghao-web-page/labs/reasoning-trace-explorer/) · ICML 2026**<br>
-When should confidence outweigh a majority vote? Try three synthetic examples, including a case where confidence points to the wrong answer. [CDG code](https://github.com/Accenture/CDG) · [Paper](https://arxiv.org/abs/2605.25244)
+When should confidence outweigh a majority vote? Try three synthetic examples, including a case where confidence points to the wrong answer. [Demo source](https://github.com/mikelmh025/reasoning-trace-explorer) · [CDG code](https://github.com/Accenture/CDG) · [Paper](https://arxiv.org/abs/2605.25244)
 
 **[World Model Playground](https://mikelmh025.github.io/Minghao-web-page/labs/world-model-playground/) · Interactive physics**<br>
-Move a barrier and find the first frame where a forecast diverges from the simulated path. Try a glancing strike, a gravity arc or a bank shot. [World models guide](https://mikelmh025.github.io/Minghao-web-page/decks/world-models.html#p23)
+Move a barrier and find the first frame where a forecast diverges from the simulated path. Try a glancing strike, a gravity arc or a bank shot. [Demo source](https://github.com/mikelmh025/world-model-playground) · [World models guide](https://mikelmh025.github.io/Minghao-web-page/decks/world-models.html#p23)
 
 ## Tools and visual experiments
 
