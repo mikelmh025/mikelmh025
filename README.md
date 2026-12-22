@@ -22,6 +22,9 @@ Generated images show users how a search system interprets their query so they c
 **Tag-based avatars** · NeSy 2025 · [Paper](https://proceedings.mlr.press/v284/liu25a.html)<br>
 We used descriptions of facial features to build editable 3D avatars from portraits.
 
+**Human and AI classification errors** · AAAI 2025 Oral · [Paper](https://doi.org/10.1609/aaai.v39i13.33568) · [Interactive project](https://mikelmh025.github.io/Minghao-web-page/labs/human-ai-perception/) · [Code](https://github.com/mikelmh025/human-ai-classification-errors) · [Paired votes](https://huggingface.co/datasets/mikelmh025/human-ai-classification-errors)<br>
+When both classifiers were wrong, two models chose the same wrong class 78.75% of the time. A model and a human agreed 34.96% of the time. We evaluated [confidence-based deferral](https://mikelmh025.github.io/Minghao-web-page/labs/human-ai-perception/#team) using our predictions and the [CIFAR-N](https://github.com/UCSC-REAL/cifar-10-100n) annotations.
+
 **ChainGAN** · ICPR 2022 · [Paper](https://ieeexplore.ieee.org/document/9956704)<br>
 We studied low-light image enhancement with chain-consistent adversarial networks.
 
